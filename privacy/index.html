@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peeklingo privacy policy</title>
+<style>
+body{margin:0;background:#F2F3EF;color:#15171B;font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font:700 32px/1.2 Sora,Inter,system-ui,sans-serif;margin:0 0 8px}
+h2{font:600 20px/1.3 Sora,Inter,system-ui,sans-serif;margin:32px 0 8px}
+a{color:#3D5700} code{font-size:.9em;background:#E7E9E3;padding:1px 4px;border-radius:4px}
+ul{padding-left:22px} li{margin:6px 0}
+@media (prefers-color-scheme:dark){body{background:#0F1114;color:#EEF0EA}a{color:#C8F03C}code{background:#22262D}}
+</style></head>
+<body><main>
+<h1>Peeklingo privacy policy</h1>
+<p><em>Last updated: 2 December 2026 · App: Peeklingo: Screen Translator (Android, <code>com.peeklingo.app</code>)</em></p>
+<p>Peeklingo translates text that is on your screen. It has access to the screen only while you have started a session, and it reads text only when you ask for a translation (tap the bubble, or the Region / Full screen action). Recognition and translation run on your phone.</p>
+<h2>What the app captures, and when</h2>
+<ul>
+<li><strong>Your screen, during a session you started.</strong> Android shows its own screen-sharing consent dialog every time you start a session and shows its screen-sharing indicator while it runs. The app also shows a session notification (if you allowed notifications). You can stop the session from the bubble menu, the notification or the Quick Settings tile; it also stops when Android revokes screen sharing.</li>
+<li><strong>How frames are used.</strong> While a session runs, Android delivers screen frames to the app's memory; each frame is discarded right after use, and frames the app does not need are dropped unread. The app uses frames in three cases only, always in memory:
+<ul>
+<li><strong>at session start</strong> (and after you move the bubble or the display changes), a short check of a few frames that looks only at the bubble's own pixels, to confirm the screen is captured correctly — no text is read;</li>
+<li><strong>when you ask for a translation</strong>: one frame of the screen (or of the region you selected) is recognized and translated on the device;</li>
+<li><strong>one automatic retry of that same request</strong>, e.g. when a language model finished downloading or the screen changed while translating.</li>
+</ul></li>
+<li><strong>Never</strong>: the app does not record video, does not save screenshots, and does not read text between your requests.</li>
+</ul>
+<h2>What is stored on your phone</h2>
+<ul>
+<li><strong>Your settings</strong> (target language, bubble and label preferences and similar) in the app's private storage.</li>
+<li><strong>Language models</strong> you download (about 30–40 MB each), in the app's private storage.</li>
+<li><strong>Not stored</strong>: screen frames, screenshots, recognized text and translations are never written to storage, logs or crash reports. The recognized text of the last result is kept in memory while it is on screen (so you can copy it or re-translate it from another language) and is cleared when the session ends.</li>
+<li>Delete everything stored on the phone at any time: Settings › Privacy › "Delete all app data", or uninstall the app. This does not delete the technical records Google's servers keep for model downloads (see below); those are handled under Google's retention policies.</li>
+</ul>
+<h2>What leaves your phone</h2>
+<ul>
+<li><strong>Screen content and text: never.</strong> Text recognition and translation use Google ML Kit models that run on the device (translations are powered by Google Translate technology); ML Kit does not send images, text or translations to Google.</li>
+<li><strong>Language model downloads.</strong> The first time you choose a language (or the first time a language is detected on your screen), the app downloads its translation model from Google's servers. To find the right model files, Google ML Kit may contact Firebase Installations and Firebase Remote Config. These requests carry technical information — a per-installation identifier that is not intended to identify you, the app's package name and version, device model and Android version, and the requested languages — and are encrypted (HTTPS). Peeklingo cannot see or delete these records; Google keeps them under its own retention rules. The model file itself is downloaded by Android's download manager. See Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</li>
+<li><strong>ML Kit usage metrics.</strong> Google ML Kit is designed to send diagnostic and usage metrics (e.g. latency, error codes, feature version) to Google. Peeklingo turns this upload off: the metrics are discarded on the phone and never sent.</li>
+<li><strong>Fonts.</strong> The app's fonts may be fetched once by Google Play services' font provider; this is done by Play services, not by Peeklingo, and contains no information about you.</li>
+<li><strong>Feedback.</strong> If you send feedback, the app opens your own e-mail app with a pre-filled message; nothing is sent unless you send that e-mail. Device information is included only if you leave that option on. Screen content and translations are never included.</li>
+</ul>
+<p>The app has no account, no ads, no analytics or advertising SDKs, and no in-app purchases. We do not sell or share personal data.</p>
+<h2>Permissions</h2>
+<ul>
+<li><strong>Display over other apps</strong> — to draw the bubble and the translations on top of the app you are reading. The app cannot read or tap anything through this permission.</li>
+<li><strong>Screen sharing (MediaProjection) and a foreground service</strong> — to take the frame you asked to translate while your session runs. Android asks for consent every session.</li>
+<li><strong>Notifications</strong> — to show the session notification with Stop, Pause and mode actions, and an alert when a session stops. If you don't allow notifications, sessions still work; stop them from the bubble menu or the Quick Settings tile (Android's own screen-sharing indicator stays visible).</li>
+<li><strong>Internet / network state</strong> — to download language models and to tell you when you are offline.</li>
+</ul>
+<p>The app does not use an Accessibility Service, does not bypass screens that apps protect from capture (those appear black and are not translated), and does not automate any app or game.</p>
+<h2>Children</h2>
+<p>Peeklingo is a general-audience utility and is not directed at children under 13.</p>
+<h2>Changes</h2>
+<p>We will update this page when the app's data handling changes and change the date above. Material changes will also be noted in the app's release notes.</p>
+<h2>Contact</h2>
+<p><a href="https://github.com/haiithust/peeklingo/issues">github.com/haiithust/peeklingo/issues</a></p>
+</main></body></html>
